@@ -1,0 +1,113 @@
+/* ============================================================
+   THE DENTAL HAUZ — DESIGN TOKENS
+   THE JADE HOUSE identity. Single source of truth; nothing in
+   the site hard-codes a value. The logo (lotus + wordmark) is
+   the fixed point — everything else was rebuilt around it.
+   ============================================================ */
+
+:root {
+
+  /* --- JADE — the house colour ------------------------------
+     Deep lacquer green. Health, longevity, something kept and
+     passed down — and no dental brand within thirty miles of
+     Kennedy Road touches it. Reads near-black, reveals as green. */
+  --jade-950: #071B14;
+  --jade-900: #0B2B21;   /* deepest ground, footer */
+  --jade-800: #0E3529;   /* primary house dark */
+  --jade-700: #145240;   /* elevated dark surfaces, borders on dark */
+  --jade-600: #1E6B54;   /* buttons, active states */
+  --jade-500: #2E8A6E;   /* hover accents */
+  --jade-300: #8FBFAC;   /* muted text on dark */
+  --jade-100: #E0EBE3;   /* affirmative tints on light */
+
+  /* --- PORCELAIN — the ground -------------------------------
+     Warm porcelain with the faintest celadon cast. Never white,
+     never grey: glaze, not gypsum. */
+  --porcelain-50:  #FBFAF5;  /* page background */
+  --porcelain-100: #F3F1E8;
+  --porcelain-200: #E9E6D9;
+  --porcelain-300: #D7D2C0;
+  --porcelain-400: #B4AD96;
+
+  /* --- GOLD — the mark --------------------------------------
+     Unchanged: the logo's metal. Rules, numerals, the lotus.
+     Never a fill behind text, never body text on light except
+     gold-700. */
+  --gold-700: #6E5529;
+  --gold-600: #8A6D3B;
+  --gold-500: #A88A4F;
+  --gold-400: #C4A661;
+  --gold-300: #DCC894;
+
+  /* --- CLAY — functional alarm, muted ----------------------- */
+  --clay-700: #96432D;
+  --clay-100: #F6E8E1;
+
+  /* --- SEMANTIC --------------------------------------------- */
+  --bg:            var(--porcelain-50);
+  --bg-alt:        var(--porcelain-100);
+  --surface:       var(--porcelain-200);
+  --text:          var(--jade-900);
+  --text-muted:    #46564C;             /* jade-grey ink, AA on porcelain */
+  --text-invert:   var(--porcelain-50);
+  --text-on-dark-muted: var(--jade-300);
+  --rule:          var(--porcelain-300);
+  --rule-gold:     var(--gold-500);
+  --link:          var(--jade-600);
+  --focus:         var(--jade-600);
+  --alert-700:     var(--clay-700);
+  --alert-100:     var(--clay-100);
+
+  /* --- TYPE -------------------------------------------------
+     Marcellus is an inscriptional Roman — the wordmark's kin.
+     One weight; scale and air do the work. Figtree carries every
+     functional surface with second-language clarity. */
+  --font-display: "Marcellus", "Times New Roman", Georgia, serif;
+  --font-text: "Figtree", -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+
+  --fs-display: clamp(2.8rem, 6.4vw, 6.1rem);
+  --fs-h1:      clamp(2.2rem, 4.6vw, 3.9rem);
+  --fs-h2:      clamp(1.7rem, 3vw,   2.6rem);
+  --fs-h3:      clamp(1.22rem, 2vw,  1.5rem);
+  --fs-lead:    clamp(1.1rem,  1.5vw, 1.3rem);
+  --fs-body:    1.0625rem;   /* 17px — deliberately above default */
+  --fs-small:   0.9375rem;
+  --fs-micro:   0.8125rem;
+
+  --lh-display: 1.04;
+  --lh-heading: 1.14;
+  --lh-body:    1.62;
+
+  --tracking-display: 0.005em;   /* Marcellus is already tight; let it breathe */
+  --tracking-caps:    0.16em;    /* inscriptional caps want air */
+  --tracking-micro:   0.14em;
+
+  /* --- SPACE — 8px base ------------------------------------- */
+  --s-1: 0.5rem;   --s-2: 1rem;    --s-3: 1.5rem;
+  --s-4: 2.5rem;   --s-5: 4rem;    --s-6: 6rem;
+  --s-7: 9rem;
+  --section-y: clamp(4rem, 9vw, 8rem);
+
+  /* --- MEASURE ---------------------------------------------- */
+  --w-page:    1280px;
+  --w-read:    740px;
+  --w-narrow:  560px;
+  --gutter:    clamp(1.25rem, 4vw, 3.5rem);
+
+  /* --- FORM --------------------------------------------------
+     Square. Lacquer boxes and cut stone, not app chrome. */
+  --radius: 0px;
+  --border: 1px;
+  --shadow-float: 0 -1px 28px rgba(7, 27, 20, 0.14);
+
+  /* --- MOTION ----------------------------------------------- */
+  --ease: cubic-bezier(0.2, 0.6, 0.2, 1);
+  --dur-fast: 180ms;
+  --dur: 260ms;
+  --dur-slow: 420ms;
+  --dur-slower: 700ms;  /* entrances only — the house does not hurry */
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --dur-fast: 0.01ms; --dur: 0.01ms; --dur-slow: 0.01ms; --dur-slower: 0.01ms; }
+}

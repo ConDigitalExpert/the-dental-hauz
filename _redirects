@@ -1,0 +1,11 @@
+# Netlify / Cloudflare Pages format. Adapt for your host.
+/call-us-now/                       /contact.html            301
+/dentist-office-on-hwy7-markham/    /contact.html            301
+/testimonial/                       /                        301
+/testimonial                        /                        301
+/our-services/                      /services.html           301
+/services/                          /services.html           301
+/about-us/                          /about.html              301
+/contact-us/                        /contact.html            301
+/faqs/                              /faq.html                301
+/forms/                             /first-visit.html        301
